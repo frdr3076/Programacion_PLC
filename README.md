@@ -365,31 +365,32 @@ El diagrama ladder implementado es el siguiente:<br>
 El montaje del circuito es el siguiente: <br>
 <img src="imagenes/nivel_3_y_4/2-control_analogico/Variador_control_analogico.jpeg" alt="circuito_variador_con_potenciometro" width="60%">
 
-[Ejercicio control analogico](Programas/Clase2_PLCN3y4)
-[Ejercicio control analogico con variador](Programa/Clase2_PLCN3y4_variador/)
+[Ejercicio control analogico](Programas/Clase2_PLCN3y4) <br>
+[Ejercicio control analogico con variador](Programa/Clase2_PLCN3y4_variador/) <br>
 
 ## Clase 14 - Control analogico con HMI
 Similar al ejercicio de clase anterior, pero en este ejercicio se utiliza un potenciometro, si se encuentra en la posición del medio el motor debe estar apagado, en cambio si se mueve al extremo izquierdo debe girar a máxima velocidad en un sentido antihorario y si el potenciometro se lleva al extremo opuesto debe girar a máxima velocidad en sentido horario.
 
 Debe ajustarse el SCALE_X entre -27648 y 27648 para que entregue la tensión entre 0V y 10V de forma correcta.
 
-<img src="imagenes/diagramas/PLC_Nivel_3y4_Clase3_ejercicio_variador_pot_hmi.jpeg" alt="variador_pot_hmi" width="60%">
+<img src="imagenes/diagramas/PLC_Nivel_3y4_Clase3_ejercicio_variador_pot_hmi.jpg" alt="variador_pot_hmi" width="60%">
 
-[Ejercicio control analogico con display HMI](Programas/Clase3_PLCN3y4_ejercicio_variador_potenciometro_display/)
+<br>
+[Ejercicio control analogico con display HMI](Programas/Clase3_PLCN3y4_ejercicio_variador_potenciometro_display/) <br>
 
 ## Clase 15 - Introduccion a los contadores rapidos
 
-Esquematico:
+Esquemático:
+<br>
+<img src="imagenes\diagramas\Diagrama_intro_Contadores_Rapidos.jpg" alt="diagrama_ejercicio_intro_cont_rapido" width="60%">
 
-<img src="imagenes\diagramas\Diagrama_intro_Contadores_Rapidos" alt="diagrama_ejercicio_intro_cont_rapido" width="60%">
-
-Diagrama_intro_Contadores_Rapidos.jpg
+<br>
 
 Imagenes de conexionado:
 
-<img src="imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\conexion_motor_contadores_rapidos_2026-11-20" alt="intro_cont_rapidos_conex_motor" width="60%">
+<img src="imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\conexion_motor_contadores_rapidos_2026-11-20.jpeg" alt="intro_cont_rapidos_conex_motor" width="60%">
 
-<img src="imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\conexion_plc_hmi_2026-11-20" alt="intro_cont_rapidos_conex_plc" width="60%">
+<img src="imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\conexion_plc_hmi_2026-11-20.jpeg" alt="intro_cont_rapidos_conex_plc" width="60%">
 
 <br>
 
