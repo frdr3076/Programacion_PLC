@@ -410,7 +410,7 @@ Este ejercicio propone utilizar pantalla HMI para configurar el sentido de giro 
 
 <br>
 Esquematico: <br>
-<img src="imagenes\diagramas\Contador_Rapido_con_HMI.jpg" alt="diag_cont_rapido_con_hmi" width="55%">
+<img src="imagenes\diagramas\Contador_Rapido_con_HMI.jpg" alt="diag_cont_rapido_con_hmi" width="65%">
 <br>
 
 Programa:
@@ -446,7 +446,7 @@ En la siguiente carpeta se tiene video del funcionamiento del sistema completo q
 ## Clase 17 - Redes industriales
 
 Esquema de una red industrial: <br>
-<img src="imagenes\diagramas\Diagrama_comunicacion_industrial.jpg" alt="diagrama_red_industrial" width="50%">
+<img src="imagenes\diagramas\Diagrama_comunicacion_industrial.jpg" alt="diagrama_red_industrial" width="45%">
 <br>
 
 Programa:
@@ -454,7 +454,7 @@ Programa:
 Se realiza ejercicio que consiste en comunicar dos PLCs S7-200 entre sí, y al activar %I0.0 en uno active la salida %Q0.0 del otro.
 Esta es una comunicación punto a punto que utiliza el puerto 0 y comparten variables de memoria entre los PLCs.<br>
 
-<img src="imagenes\diagramas\comunicacion_punto_a_punto.jpg" alt="comunicacion_punto_a_punto" width="50%">
+<img src="imagenes\diagramas\comunicacion_punto_a_punto.jpg" alt="comunicacion_punto_a_punto" width="45%">
 <br>
 
 Para configurar la red industrial, tener en cuenta los siguientes pasos:
