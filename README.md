@@ -83,13 +83,13 @@ Asociada a contactores, al energizarse lo cerrará.
 ## Clase 2 - Armado de arranque directo motor trifasico
 <strong>Esquematico arranque directo:</strong><br>
 [Programa: CADe_Clase1_arranque_directo](Programas/)<br><br>
-<img src="imagenes/2-arranque_directo/arranque_directo_y_parada_motor_trifasico.svg" alt="Arranque directo motor trifasico" width="120%"><br>
+<img src="imagenes/2-arranque_directo/arranque_directo_y_parada_motor_trifasico.svg" alt="Arranque directo motor trifasico" width="80%"><br>
 <br><br>
 
 ## Clase 3 - Arranque directo e inversion de giro
 <strong>Esquematico arranque directo e inversion de giro:</strong><br>
 [Programa: CADe_Clase3_arranque_directo_e_inversion_giro](Programas/)<br><br>
-<img src="imagenes/3-arranque_directo_e_inversion/esquema_arranque_trifasico_directo_e_inversion_de_giro.svg" alt="Arranque directo motor trifasico" width="120%"><br>
+<img src="imagenes/3-arranque_directo_e_inversion/esquema_arranque_trifasico_directo_e_inversion_de_giro.svg" alt="Arranque directo motor trifasico" width="80%"><br>
 <br><br><br><br>
 
 ## Clase 4 - Arranque estrella triangulo
@@ -103,11 +103,11 @@ Tensión nominal: 400/690 V (triangulo/estrella) o rango de 380-420V/660-725 V (
 Corriente nominal: 9,6 A en triangulo / 5,5 A en estrella para 400/690V (y hasta 10 A / 5,8 A en el rango de voltaje extendido).<br>
 <br>
 <strong>Temporizador retardo a conexion:</strong><br>
-<img src="imagenes/4-estrella_triangulo/timer_retardo_conexion.jpg" alt="Temporizador con retardo a conexion" width="60%"><br>
+<img src="imagenes/4-estrella_triangulo/timer_retardo_conexion.jpg" alt="Temporizador con retardo a conexion" width="45%"><br>
 <br><br><br><br>
 <strong>Contactores estrella y triangulo:</strong><br>
-<img src="imagenes/4-estrella_triangulo/contactor_triangulo.jpg" alt="Contactor triangulo" width="60%"><br>
-<img src="imagenes/4-estrella_triangulo/contactor_estrella.jpg" alt="Contactor triangulo" width="60%"><br>
+<img src="imagenes/4-estrella_triangulo/contactor_triangulo.jpg" alt="Contactor triangulo" width="45%"><br>
+<img src="imagenes/4-estrella_triangulo/contactor_estrella.jpg" alt="Contactor triangulo" width="45%"><br>
 <a href="imagenes/4-estrella_triangulo/video_conexion_triangulo_estrella.mp4">Ver video demostración</a>
 <br>
 
@@ -239,10 +239,10 @@ Introducción a contadores en Schneider y Siemens (ascendentes, descendentes, am
 <img src="imagenes/9-contadores/diagrama_contador_ctud.jpg" alt="Diagrama contadores CTUD" width="60%">
 
 Aplicación en ejercicio de cintas transportadoras.<br>
-<img src="imagenes/9-contadores/ladder_cintas_contadores.jpg" alt="Ladder Cintas transportadoras con Contadores" width="60%">
+<img src="imagenes/9-contadores/ladder_cintas_contadores.jpg" alt="Ladder Cintas transportadoras con Contadores" width="70%">
 
 Cintas transportadoras con Veijeo<br>
-<img src="imagenes/9-contadores/veijeo_cintas_transportadoras_contadores_mejorado.jpg" alt="Veijeo cintas transportadoras mejoradas" width="60%">
+<img src="imagenes/9-contadores/veijeo_cintas_transportadoras_contadores_mejorado.jpg" alt="Veijeo cintas transportadoras mejoradas" width="70%">
 
 ## Clase 10 - Variador de velocidad
 Para sistemas trifásicos, mejora las condiciones de arranque.<br>
@@ -291,12 +291,12 @@ Numero     Byte donde empieza el dato <br>
 <br>
 
 Como ejercitación utilizamos condiciones para encender en diferentes momentos un semaforo.<br>
-<img src="imagenes/12-condicionales/programa_plc_semaforo_condiciones.jpeg" alt="Programa Semaforo Condicionales" width="45%">
+<img src="imagenes/12-condicionales/programa_plc_semaforo_condiciones.jpeg" alt="Programa Semaforo Condicionales" width="55%">
 <br>
 
 Las variables utilizadas para este programa fueron:
 <br>
-<img src="imagenes/12-condicionales/variables_plc_semaforo_condicionales.jpeg" alt="Variables Semaforo con Condicionales" width="45%">
+<img src="imagenes/12-condicionales/variables_plc_semaforo_condicionales.jpeg" alt="Variables Semaforo con Condicionales" width="55%">
 <br>
 Se puede ver el funcionamiento del programa en la siguiente carpeta: en el archivo "funcionamiento_semaforo_condicionales.mp4.mp4" <br>
 [Semaforo con condiciones](imagenes/12-condicionales/)
@@ -443,7 +443,7 @@ En la siguiente carpeta se tiene video del funcionamiento del sistema completo q
 
 ## Clase 17 - Redes industriales
 
-Esquema de una red industrial:
+Esquema de una red industrial: <br>
 <img src="imagenes\diagramas\Diagrama_comunicacion_industrial.jpg" alt="diagrama_red_industrial" width="50%">
 <br>
 
@@ -463,21 +463,21 @@ Se deberán hacer 2 programas, es decir 1 programa para configurar cada PLC.
 
 1- Programa 1: Utilizar bloque NET_EXE con timeout de 500 y asignar M30.0 y M30.1 a Ciclo y Error respectivamente.<br>
    Luego utilizar bloque MOV para asignar VB0 a QB0.<br>
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial1.jpg" alt="config_red_industrial1" width="50%">
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial1.jpg" alt="config_red_industrial1" width="60%">
 
 <br>
    El Programa 2 será similar pero en MOV_B asignamos IN:IB0 y OUT:VB10. <br>
 
 2- Programa 1 y 2 - En "Asistentes" se debe configurar la NET el puerto de comunicación en el que ambos PLC van a escribir y leer datos de memoria entre sí, se hace a través de "Puerto de comunicación": <br>
 
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial2.jpg" alt="config_red_industrial2" width="50%">
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial2.jpg" alt="config_red_industrial2" width="60%">
 <br>
 
 En el asistente de configuración hay que completar las opciones con NETR y NETW. <br>
 Para NETR, especifica que se leeran 2 bytes de la CPU remota, que la dirección de CPU remota es la 4 y donde se deben guardar y leer los datos.
 En este caso, guardar de VB0 a VB1 y leer de VB10 a VB11. <br>
 
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial3.jpg" alt="config_red_industrial3" width="50%">
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial3.jpg" alt="config_red_industrial3" width="60%">
 <br>
 
 Para NETW, también se leen 2 bytes de la CPU remota, direccion de CPU remota es 4, pero en este caso, leer de VB2 a VB3 y guardar de VB12 a VB13. <br>
@@ -485,12 +485,12 @@ Para NETW, también se leen 2 bytes de la CPU remota, direccion de CPU remota es
 
 3- Los puertos de comunicación tienen sus direcciones de CPU separadas, para uno será la dirección 3 y para otro el 4.<br>
    Se configura en Comunicacion > Puertos de comunicacion > Direccion de la CPU. <br>
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial4.jpg" alt="config_red_industrial4" width="50%"><br>
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial5.jpg" alt="config_red_industrial5" width="50%"><br>
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial4.jpg" alt="config_red_industrial4" width="60%"><br>
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial5.jpg" alt="config_red_industrial5" width="60%"><br>
 
 4- Programas 1 y 2: Tienen las siguientes configuraciones y direcciones de memoria.<br>
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial6.jpg" alt="config_red_industrial6" width="50%"><br>
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial7.jpg" alt="config_red_industrial7" width="50%"><br>
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial6.jpg" alt="config_red_industrial6" width="60%"><br>
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial7.jpg" alt="config_red_industrial7" width="60%"><br>
 
 5- Al pulsar el switch %I0.0 se debe accionar el %Q0.0 y encender LED.<br>
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\conexion_red_industrial.jpg" alt="conexion_red_industrial" width="50%"><br>
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\conexion_red_industrial.jpg" alt="conexion_red_industrial" width="60%"><br>
