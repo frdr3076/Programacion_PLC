@@ -383,7 +383,6 @@ Debe ajustarse el SCALE_X entre -27648 y 27648 para que entregue la tensión ent
 Esquemático:
 <br>
 <img src="imagenes\diagramas\Diagrama_intro_Contadores_Rapidos.jpg" alt="diagrama_ejercicio_intro_cont_rapido" width="60%">
-
 <br>
 
 Imagenes de conexionado:
@@ -410,18 +409,25 @@ Este ejercicio propone utilizar pantalla HMI para configurar el sentido de giro 
 
 <br>
 Esquematico:
-<img src="imagenes\diagramas\Contador_Rapido_con_HMI.jpg" alt="diag_cont_rapido_con_hmi" width="60%">
+<img src="imagenes\diagramas\Contador_Rapido_con_HMI.jpg" alt="diag_cont_rapido_con_hmi" width="50%">
 <br>
 
 Programa:
 
 [Programa de contador rapido con pantalla HMI](Programas\Proyecto_Contador_Rapido_HMI)
+
 <br>
+
 <img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\programa_ladder_cont_rap_hmi.jpg" alt="programa_ladder_cont_rap_hmi" width="60%">
+
 <br>
+
 <img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\interface_hmi_con_cont_rap.jpg" alt="interface_hmi_con_cont_rap" width="60%">
+
 <br>
+
 <img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\variables_de_cont_rap_con_hmi.jpg" alt="variables_de_cont_rap_con_hmi" width="60%">
+
 <br><br>
 
 Resultado:
@@ -430,6 +436,7 @@ Resultado:
 
 <br>
 En la siguiente carpeta se tiene video del funcionamiento del sistema completo que utiliza plc, variador, pantalla hmi y motor trifasico con contadores rapidos:
+
 <br>
 [Video funcionamiento: variador, contadores rapidos y HMI](imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\video_funcionamiento_cont_rap_hmi)
 <br>
@@ -449,16 +456,16 @@ Esta es una comunicación punto a punto que utiliza el puerto 0 y comparten vari
 <img src="imagenes\diagramas\comunicacion_punto_a_punto.jpg" alt="comunicacion_punto_a_punto" width="60%">
 <br>
 
-<br>
 Para configurar la red industrial, tener en cuenta los siguientes pasos:
 <br>
-Se deberán hacer 2 programas, es decir 1 programa para configurar cada PLC.
 
+Se deberán hacer 2 programas, es decir 1 programa para configurar cada PLC.
 <br>
 
 1- Programa 1: Utilizar bloque NET_EXE con timeout de 500 y asignar M30.0 y M30.1 a Ciclo y Error respectivamente.<br>
-   Luego utilizar bloque MOV para asignar VB0 a QB0 <br>
+   Luego utilizar bloque MOV para asignar VB0 a QB0.<br>
 <img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial1.jpg" alt="config_red_industrial1" width="60%">
+
 <br>
    El Programa 2 será similar pero en MOV_B asignamos IN:IB0 y OUT:VB10. <br>
 
