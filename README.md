@@ -381,14 +381,14 @@ Debe ajustarse el SCALE_X entre -27648 y 27648 para que entregue la tensión ent
 
 Esquemático:
 <br>
-<img src="imagenes\diagramas\Diagrama_intro_Contadores_Rapidos.jpg" alt="diagrama_ejercicio_intro_cont_rapido" width="50%">
+<img src="imagenes\diagramas\Diagrama_intro_Contadores_Rapidos.jpg" alt="diagrama_ejercicio_intro_cont_rapido" width="45%">
 <br>
 
 Imagenes de conexionado:
 
-<img src="imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\conexion_motor_contadores_rapidos_2026-11-20.jpeg" alt="intro_cont_rapidos_conex_motor" width="50%"> <br>
+<img src="imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\conexion_motor_contadores_rapidos_2026-11-20.jpeg" alt="intro_cont_rapidos_conex_motor" width="45%"> <br>
 
-<img src="imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\conexion_plc_hmi_2026-11-20.jpeg" alt="intro_cont_rapidos_conex_plc" width="50%">
+<img src="imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\conexion_plc_hmi_2026-11-20.jpeg" alt="intro_cont_rapidos_conex_plc" width="45%">
 
 <br>
 
@@ -408,7 +408,7 @@ Este ejercicio propone utilizar pantalla HMI para configurar el sentido de giro 
 
 <br>
 Esquematico: <br>
-<img src="imagenes\diagramas\Contador_Rapido_con_HMI.jpg" alt="diag_cont_rapido_con_hmi" width="55%">
+<img src="imagenes\diagramas\Contador_Rapido_con_HMI.jpg" alt="diag_cont_rapido_con_hmi" width="65%">
 <br>
 
 Programa:
@@ -417,21 +417,21 @@ Programa:
 
 <br>
 
-<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\programa_ladder_cont_rap_hmi.jpg" alt="programa_ladder_cont_rap_hmi" width="55%">
+<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\programa_ladder_cont_rap_hmi.jpg" alt="programa_ladder_cont_rap_hmi" width="65%">
 
 <br>
 
-<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\interface_hmi_con_cont_rap.jpg" alt="interface_hmi_con_cont_rap" width="55%">
+<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\interface_hmi_con_cont_rap.jpg" alt="interface_hmi_con_cont_rap" width="65%">
 
 <br>
 
-<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\variables_de_cont_rap_con_hmi.jpg" alt="variables_de_cont_rap_con_hmi" width="55%">
+<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\variables_de_cont_rap_con_hmi.jpg" alt="variables_de_cont_rap_con_hmi" width="65%">
 
 <br><br>
 
 Resultado:
 
-<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\pantalla_hmi.jpg" alt="pantalla_hmi" width="55%">
+<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\pantalla_hmi.jpg" alt="pantalla_hmi" width="65%">
 
 <br>
 En la siguiente carpeta se tiene video del funcionamiento del sistema completo que utiliza plc, variador, pantalla hmi y motor trifasico con contadores rapidos:
