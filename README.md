@@ -381,14 +381,14 @@ Debe ajustarse el SCALE_X entre -27648 y 27648 para que entregue la tensión ent
 
 Esquemático:
 <br>
-<img src="imagenes\diagramas\Diagrama_intro_Contadores_Rapidos.jpg" alt="diagrama_ejercicio_intro_cont_rapido" width="60%">
+<img src="imagenes\diagramas\Diagrama_intro_Contadores_Rapidos.jpg" alt="diagrama_ejercicio_intro_cont_rapido" width="50%">
 <br>
 
 Imagenes de conexionado:
 
-<img src="imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\conexion_motor_contadores_rapidos_2026-11-20.jpeg" alt="intro_cont_rapidos_conex_motor" width="60%">
+<img src="imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\conexion_motor_contadores_rapidos_2026-11-20.jpeg" alt="intro_cont_rapidos_conex_motor" width="50%"> <br>
 
-<img src="imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\conexion_plc_hmi_2026-11-20.jpeg" alt="intro_cont_rapidos_conex_plc" width="60%">
+<img src="imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\conexion_plc_hmi_2026-11-20.jpeg" alt="intro_cont_rapidos_conex_plc" width="50%">
 
 <br>
 
@@ -398,8 +398,8 @@ Programa de contador rápido: [Programa Contador Rapido](Programas/Proyecto_Cont
 
 También en los siguientes videos se pueden ver ejemplos de utilización de PWM y Tren de pulsos utilizando Twido de Schneider y motor de continua:
 
-[Ejemplo de aplicación de tren de pulsos (PLS)](imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\PLS_2026-11-20.mp4) 
-[Ejemplo de modulación de ancho de pulso (PWM)](imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\PWM_2026-11-20.mp4)
+[Ejemplo de aplicación de tren de pulsos (PLS)](imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\PLS_2026-11-20.mp4) <br>
+[Ejemplo de modulación de ancho de pulso (PWM)](imagenes\nivel_3_y_4\4-introduccion_contadores_rapidos\PWM_2026-11-20.mp4)<br>
 
 
 ## Clase 16 - Ejercicio Contadores Rapidos y HMI
@@ -407,8 +407,8 @@ También en los siguientes videos se pueden ver ejemplos de utilización de PWM 
 Este ejercicio propone utilizar pantalla HMI para configurar el sentido de giro del motor, así como introducir la velocidad del motor deseada entre 0 y 3000 rpm, finalmente visualizar el valor actual de velocidad de motor en un gráfico de barra.
 
 <br>
-Esquematico:
-<img src="imagenes\diagramas\Contador_Rapido_con_HMI.jpg" alt="diag_cont_rapido_con_hmi" width="45%">
+Esquematico: <br>
+<img src="imagenes\diagramas\Contador_Rapido_con_HMI.jpg" alt="diag_cont_rapido_con_hmi" width="55%">
 <br>
 
 Programa:
@@ -417,21 +417,21 @@ Programa:
 
 <br>
 
-<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\programa_ladder_cont_rap_hmi.jpg" alt="programa_ladder_cont_rap_hmi" width="45%">
+<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\programa_ladder_cont_rap_hmi.jpg" alt="programa_ladder_cont_rap_hmi" width="55%">
 
 <br>
 
-<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\interface_hmi_con_cont_rap.jpg" alt="interface_hmi_con_cont_rap" width="60%">
+<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\interface_hmi_con_cont_rap.jpg" alt="interface_hmi_con_cont_rap" width="55%">
 
 <br>
 
-<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\variables_de_cont_rap_con_hmi.jpg" alt="variables_de_cont_rap_con_hmi" width="60%">
+<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\variables_de_cont_rap_con_hmi.jpg" alt="variables_de_cont_rap_con_hmi" width="55%">
 
 <br><br>
 
 Resultado:
 
-<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\pantalla_hmi.jpg" alt="pantalla_hmi" width="60%">
+<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\pantalla_hmi.jpg" alt="pantalla_hmi" width="55%">
 
 <br>
 En la siguiente carpeta se tiene video del funcionamiento del sistema completo que utiliza plc, variador, pantalla hmi y motor trifasico con contadores rapidos:
@@ -444,7 +444,7 @@ En la siguiente carpeta se tiene video del funcionamiento del sistema completo q
 ## Clase 17 - Redes industriales
 
 Esquema de una red industrial:
-<img src="imagenes\diagramas\Diagrama_comunicacion_industrial.jpg" alt="diagrama_red_industrial" width="60%">
+<img src="imagenes\diagramas\Diagrama_comunicacion_industrial.jpg" alt="diagrama_red_industrial" width="50%">
 <br>
 
 Programa:
@@ -452,7 +452,7 @@ Programa:
 Se realiza ejercicio que consiste en comunicar dos PLCs S7-200 entre sí, y al activar %I0.0 en uno active la salida %Q0.0 del otro.
 Esta es una comunicación punto a punto que utiliza el puerto 0 y comparten variables de memoria entre los PLCs.<br>
 
-<img src="imagenes\diagramas\comunicacion_punto_a_punto.jpg" alt="comunicacion_punto_a_punto" width="60%">
+<img src="imagenes\diagramas\comunicacion_punto_a_punto.jpg" alt="comunicacion_punto_a_punto" width="50%">
 <br>
 
 Para configurar la red industrial, tener en cuenta los siguientes pasos:
@@ -463,21 +463,21 @@ Se deberán hacer 2 programas, es decir 1 programa para configurar cada PLC.
 
 1- Programa 1: Utilizar bloque NET_EXE con timeout de 500 y asignar M30.0 y M30.1 a Ciclo y Error respectivamente.<br>
    Luego utilizar bloque MOV para asignar VB0 a QB0.<br>
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial1.jpg" alt="config_red_industrial1" width="60%">
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial1.jpg" alt="config_red_industrial1" width="50%">
 
 <br>
    El Programa 2 será similar pero en MOV_B asignamos IN:IB0 y OUT:VB10. <br>
 
 2- Programa 1 y 2 - En "Asistentes" se debe configurar la NET el puerto de comunicación en el que ambos PLC van a escribir y leer datos de memoria entre sí, se hace a través de "Puerto de comunicación": <br>
 
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial2.jpg" alt="config_red_industrial2" width="60%">
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial2.jpg" alt="config_red_industrial2" width="50%">
 <br>
 
 En el asistente de configuración hay que completar las opciones con NETR y NETW. <br>
 Para NETR, especifica que se leeran 2 bytes de la CPU remota, que la dirección de CPU remota es la 4 y donde se deben guardar y leer los datos.
 En este caso, guardar de VB0 a VB1 y leer de VB10 a VB11. <br>
 
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial3.jpg" alt="config_red_industrial3" width="60%">
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial3.jpg" alt="config_red_industrial3" width="50%">
 <br>
 
 Para NETW, también se leen 2 bytes de la CPU remota, direccion de CPU remota es 4, pero en este caso, leer de VB2 a VB3 y guardar de VB12 a VB13. <br>
@@ -485,12 +485,12 @@ Para NETW, también se leen 2 bytes de la CPU remota, direccion de CPU remota es
 
 3- Los puertos de comunicación tienen sus direcciones de CPU separadas, para uno será la dirección 3 y para otro el 4.<br>
    Se configura en Comunicacion > Puertos de comunicacion > Direccion de la CPU. <br>
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial4.jpg" alt="config_red_industrial4" width="60%"><br>
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial5.jpg" alt="config_red_industrial5" width="60%"><br>
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial4.jpg" alt="config_red_industrial4" width="50%"><br>
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial5.jpg" alt="config_red_industrial5" width="50%"><br>
 
 4- Programas 1 y 2: Tienen las siguientes configuraciones y direcciones de memoria.<br>
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial6.jpg" alt="config_red_industrial6" width="60%"><br>
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial7.jpg" alt="config_red_industrial7" width="60%"><br>
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial6.jpg" alt="config_red_industrial6" width="50%"><br>
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\config_red_industrial7.jpg" alt="config_red_industrial7" width="50%"><br>
 
 5- Al pulsar el switch %I0.0 se debe accionar el %Q0.0 y encender LED.<br>
-<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\conexion_red_industrial.jpg" alt="conexion_red_industrial" width="60%"><br>
+<img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\conexion_red_industrial.jpg" alt="conexion_red_industrial" width="50%"><br>
