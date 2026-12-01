@@ -372,7 +372,7 @@ Similar al ejercicio de clase anterior, pero en este ejercicio se utiliza un pot
 
 Debe ajustarse el SCALE_X entre -27648 y 27648 para que entregue la tensión entre 0V y 10V de forma correcta.
 
-<img src="imagenes/diagramas/PLC_Nivel_3y4_Clase3_ejercicio_variador_pot_hmi.jpg" alt="variador_pot_hmi" width="60%">
+<img src="imagenes/diagramas/PLC_Nivel_3y4_Clase3_ejercicio_variador_pot_hmi.jpg" alt="variador_pot_hmi" width="55%">
 
 <br>
 [Ejercicio control analogico con display HMI](Programas/Clase3_PLCN3y4_ejercicio_variador_potenciometro_display/) <br>
@@ -408,7 +408,7 @@ Este ejercicio propone utilizar pantalla HMI para configurar el sentido de giro 
 
 <br>
 Esquematico: <br>
-<img src="imagenes\diagramas\Contador_Rapido_con_HMI.jpg" alt="diag_cont_rapido_con_hmi" width="65%">
+<img src="imagenes\diagramas\Contador_Rapido_con_HMI.jpg" alt="diag_cont_rapido_con_hmi" width="55%">
 <br>
 
 Programa:
