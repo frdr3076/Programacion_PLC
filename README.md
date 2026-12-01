@@ -225,7 +225,7 @@ un sensor y un pulsador por cada piso.
 
 Utilizacion de Machine Expert - Basic (Schneider Electric) para programar y simular Ladder. En este caso ejercicio de semáforo con timers. <br>
 
-<img src="imagenes/8-schneider/semaforo_con_enclav_ladder_schneider.jpg" alt="Simulacion ladder semaforo" width="65%">
+<img src="imagenes/8-schneider/semaforo_con_enclav_ladder_schneider.jpg" alt="Simulacion ladder semaforo" width="75%">
 
 Utilizacion de Veijeo para programar pantallas HMI (HMIGXU3512X 800x480) <br>
 
