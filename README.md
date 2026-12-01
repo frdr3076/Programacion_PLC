@@ -141,7 +141,7 @@ Partes de un PLC:
 El último dígito depende el dispositivo que use en la red, Ejemplo: 192.168.0.1. Conectar el cable Ethernet.
 4) Variables PLC > Tabla de variables: Crear las variables que utilizaré en el proyecto.<br>
 
-<img src="imagenes/6-mem-set-reset/tabla_de_variables.jpg" alt="tabla_de_variables_plc" width="55%"><br>
+<img src="imagenes/6-mem-set-reset/tabla_de_variables.jpg" alt="tabla_de_variables_plc" width="45%"><br>
 6) Barra de Herramientas > Cargar dispositivo > Tipo interfaz PN/IE. Cargar información cuando esté en STOP.<br>
 <img src="imagenes/6-mem-set-reset/config_run_error.jpg" alt="config run error" width="55%"><br>
 7) Crear los bloques del programa > Main [OB1]. Siempre tener detenido programa antes de cargarlo. Utilizar "ícono de lentes" para ver ejecución de programa.
@@ -225,7 +225,7 @@ un sensor y un pulsador por cada piso.
 
 Utilizacion de Machine Expert - Basic (Schneider Electric) para programar y simular Ladder. En este caso ejercicio de semáforo con timers. <br>
 
-<img src="imagenes/8-schneider/semaforo_con_enclav_ladder_schneider.jpg" alt="Simulacion ladder semaforo" width="75%">
+<img src="imagenes/8-schneider/semaforo_con_enclav_ladder_schneider.jpg" alt="Simulacion ladder semaforo" width="90%">
 
 Utilizacion de Veijeo para programar pantallas HMI (HMIGXU3512X 800x480) <br>
 
@@ -260,8 +260,8 @@ p1001 = VELOCIDAD FIJA 1 <br>
 Combinando los BIT tenés 2^3 = 8 posibles velocidades.<br>
 <img src="imagenes/10-variador-velocidad/control_variador_velocidad.jpg" alt="Prueba variador velocidad" width="50%">
 
-Secuencia temporizada para aumentar velocidad de variador:
-<img src="imagenes/10-variador-velocidad/secuencia_variador_velocidad.jpg" alt="Equipos para secuencia variador velocidad" width="60%">
+Secuencia temporizada para aumentar velocidad de variador: <br>
+<img src="imagenes/10-variador-velocidad/secuencia_variador_velocidad.jpg" alt="Equipos para secuencia variador velocidad" width="45%">
 
 El programa de control activa salidas %Qx.x de forma progresiva hasta que los 3 bits estén activos para alcanzar máxima velocidad y detiene el motor.<br>
 <img src="imagenes/10-variador-velocidad/programa_secuencia_variador_vel.jpg" alt="Programa Secuencia Variador Velocidad" width="70%">
