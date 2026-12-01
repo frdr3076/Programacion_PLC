@@ -123,7 +123,7 @@ Corriente nominal: 9,6 A en triangulo / 5,5 A en estrella para 400/690V (y hasta
 
 Partes de un PLC:
 <br>
-<img src="imagenes/1-introduccion/partes_PLC.jpg" alt="partes PLC" width="65%">
+<img src="imagenes/1-introduccion/partes_PLC.jpg" alt="partes PLC" width="55%">
 <br>
 
 ### Lenguajes Programación PLC (IEC 61131-3)
@@ -141,9 +141,9 @@ Partes de un PLC:
 El último dígito depende el dispositivo que use en la red, Ejemplo: 192.168.0.1. Conectar el cable Ethernet.
 4) Variables PLC > Tabla de variables: Crear las variables que utilizaré en el proyecto.<br>
 
-<img src="imagenes/6-mem-set-reset/tabla_de_variables.jpg" alt="tabla_de_variables_plc" width="65%"><br>
+<img src="imagenes/6-mem-set-reset/tabla_de_variables.jpg" alt="tabla_de_variables_plc" width="55%"><br>
 6) Barra de Herramientas > Cargar dispositivo > Tipo interfaz PN/IE. Cargar información cuando esté en STOP.<br>
-<img src="imagenes/6-mem-set-reset/config_run_error.jpg" alt="config run error" width="65%"><br>
+<img src="imagenes/6-mem-set-reset/config_run_error.jpg" alt="config run error" width="55%"><br>
 7) Crear los bloques del programa > Main [OB1]. Siempre tener detenido programa antes de cargarlo. Utilizar "ícono de lentes" para ver ejecución de programa.
 <br><br>
 
@@ -239,10 +239,10 @@ Introducción a contadores en Schneider y Siemens (ascendentes, descendentes, am
 <img src="imagenes/9-contadores/diagrama_contador_ctud.jpg" alt="Diagrama contadores CTUD" width="60%">
 
 Aplicación en ejercicio de cintas transportadoras.<br>
-<img src="imagenes/9-contadores/ladder_cintas_contadores.jpg" alt="Ladder Cintas transportadoras con Contadores" width="70%">
+<img src="imagenes/9-contadores/ladder_cintas_contadores.jpg" alt="Ladder Cintas transportadoras con Contadores" width="60%">
 
 Cintas transportadoras con Veijeo<br>
-<img src="imagenes/9-contadores/veijeo_cintas_transportadoras_contadores_mejorado.jpg" alt="Veijeo cintas transportadoras mejoradas" width="70%">
+<img src="imagenes/9-contadores/veijeo_cintas_transportadoras_contadores_mejorado.jpg" alt="Veijeo cintas transportadoras mejoradas" width="60%">
 
 ## Clase 10 - Variador de velocidad
 Para sistemas trifásicos, mejora las condiciones de arranque.<br>
