@@ -381,7 +381,9 @@ Debe ajustarse el SCALE_X entre -27648 y 27648 para que entregue la tensión ent
 
 Esquemático:
 <br>
-<img src="imagenes\diagramas\Diagrama_intro_Contadores_Rapidos.jpg" alt="diagrama_ejercicio_intro_cont_rapido" width="45%">
+
+<img src="imagenes\diagramas\Diagrama_intro_Contadores_Rapidos.jpg" alt="diagrama_ejercicio_intro_cont_rapido" width="40%">
+
 <br>
 
 Imagenes de conexionado:
