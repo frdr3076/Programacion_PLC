@@ -149,9 +149,9 @@ El último dígito depende el dispositivo que use en la red, Ejemplo: 192.168.0.
 
 ### PLC Arranque directo
 <strong>PLC S7-1200:</strong><br>
-<img src="imagenes/5-clase_plc1/PLC_equipamento.jpg" alt="PLC_equipamento" width="60%"><br>
-<img src="imagenes/5-clase_plc1/PLC_equipamento_lateral.jpg" alt="PLC_equipamento_lateral" width="60%"><br>
-<img src="imagenes/5-clase_plc1/PLC_arranque_directo.jpg" alt="PLC_arranque_directo" width="60%"><br>
+<img src="imagenes/5-clase_plc1/PLC_equipamento.jpg" alt="PLC_equipamento" width="50%"><br>
+<img src="imagenes/5-clase_plc1/PLC_equipamento_lateral.jpg" alt="PLC_equipamento_lateral" width="50%"><br>
+<img src="imagenes/5-clase_plc1/PLC_arranque_directo.jpg" alt="PLC_arranque_directo" width="50%"><br>
 <br><br><br><br>
 
 ### Funciones Lógicas
@@ -225,7 +225,7 @@ un sensor y un pulsador por cada piso.
 
 Utilizacion de Machine Expert - Basic (Schneider Electric) para programar y simular Ladder. En este caso ejercicio de semáforo con timers. <br>
 
-<img src="imagenes/8-schneider/semaforo_con_enclav_ladder_schneider.jpg" alt="Simulacion ladder semaforo" width="60%">
+<img src="imagenes/8-schneider/semaforo_con_enclav_ladder_schneider.jpg" alt="Simulacion ladder semaforo" width="65%">
 
 Utilizacion de Veijeo para programar pantallas HMI (HMIGXU3512X 800x480) <br>
 
@@ -239,7 +239,7 @@ Introducción a contadores en Schneider y Siemens (ascendentes, descendentes, am
 <img src="imagenes/9-contadores/diagrama_contador_ctud.jpg" alt="Diagrama contadores CTUD" width="60%">
 
 Aplicación en ejercicio de cintas transportadoras.<br>
-<img src="imagenes/9-contadores/ladder_cintas_contadores.jpg" alt="Ladder Cintas transportadoras con Contadores" width="60%">
+<img src="imagenes/9-contadores/ladder_cintas_contadores.jpg" alt="Ladder Cintas transportadoras con Contadores" width="70%">
 
 Cintas transportadoras con Veijeo<br>
 <img src="imagenes/9-contadores/veijeo_cintas_transportadoras_contadores_mejorado.jpg" alt="Veijeo cintas transportadoras mejoradas" width="60%">
@@ -264,7 +264,7 @@ Secuencia temporizada para aumentar velocidad de variador:
 <img src="imagenes/10-variador-velocidad/secuencia_variador_velocidad.jpg" alt="Equipos para secuencia variador velocidad" width="60%">
 
 El programa de control activa salidas %Qx.x de forma progresiva hasta que los 3 bits estén activos para alcanzar máxima velocidad y detiene el motor.<br>
-<img src="imagenes/10-variador-velocidad/programa_secuencia_variador_vel.jpg" alt="Programa Secuencia Variador Velocidad" width="60%">
+<img src="imagenes/10-variador-velocidad/programa_secuencia_variador_vel.jpg" alt="Programa Secuencia Variador Velocidad" width="70%">
 <br>
 
 ## Clase 11 - HMI Siemens
