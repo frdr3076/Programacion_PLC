@@ -319,11 +319,11 @@ Cuando %M0.0 = 1, el temporizador empieza a contar hasta PT = %MD200. Al cumplir
 
 
 <br>
-<img src="imagenes/nivel_3_y_4/2-control_analogico/PLC_Nivel_3y4_Clase2_pot.jpg" alt="potenciometro" width="70%">
+<img src="imagenes/nivel_3_y_4/2-control_analogico/PLC_Nivel_3y4_Clase2_pot.jpg" alt="potenciometro" width="55%">
 <br>
 Implementación utilizando potenciometro
 <br>
-<img src="imagenes/nivel_3_y_4/2-control_analogico/potenciometro_control_analogico.jpeg" alt="circuito_potenciometro" width="60%">
+<img src="imagenes/nivel_3_y_4/2-control_analogico/potenciometro_control_analogico.jpeg" alt="circuito_potenciometro" width="55%">
 <br><br>
 
 Ahora se implementa un circuito utilizando variador de velocidad Synamics G120 para variar velocidad de motor trifásico y también el sentido de giro.
@@ -356,13 +356,13 @@ P1000	        2	      La consigna de velocidad viene de la entrada analógica <b
 P1120/P1121	 0–10 s	  Rampas de aceleración y deceleración <br>
 
 <br>
-<img src="imagenes/nivel_3_y_4/2-control_analogico/PLC_Nivel_3y4_Clase2_variador_ctrl_analogico.jpg" alt="diagrama_variador_con_potenciometro" width="70%">
+<img src="imagenes/nivel_3_y_4/2-control_analogico/PLC_Nivel_3y4_Clase2_variador_ctrl_analogico.jpg" alt="diagrama_variador_con_potenciometro" width="50%">
 <br>
 El diagrama ladder implementado es el siguiente:<br>
-<img src="imagenes/nivel_3_y_4/2-control_analogico/ladder_variador_control_analogico.jpeg" alt="ladder_variador_con_potenciometro" width="60%">
+<img src="imagenes/nivel_3_y_4/2-control_analogico/ladder_variador_control_analogico.jpeg" alt="ladder_variador_con_potenciometro" width="50%">
 <br>
 El montaje del circuito es el siguiente: <br>
-<img src="imagenes/nivel_3_y_4/2-control_analogico/Variador_control_analogico.jpeg" alt="circuito_variador_con_potenciometro" width="60%">
+<img src="imagenes/nivel_3_y_4/2-control_analogico/Variador_control_analogico.jpeg" alt="circuito_variador_con_potenciometro" width="50%">
 
 [Ejercicio control analogico](Programas/Clase2_PLCN3y4) <br>
 [Ejercicio control analogico con variador](Programa/Clase2_PLCN3y4_variador/) <br>
@@ -408,7 +408,7 @@ Este ejercicio propone utilizar pantalla HMI para configurar el sentido de giro 
 
 <br>
 Esquematico:
-<img src="imagenes\diagramas\Contador_Rapido_con_HMI.jpg" alt="diag_cont_rapido_con_hmi" width="50%">
+<img src="imagenes\diagramas\Contador_Rapido_con_HMI.jpg" alt="diag_cont_rapido_con_hmi" width="45%">
 <br>
 
 Programa:
@@ -417,7 +417,7 @@ Programa:
 
 <br>
 
-<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\programa_ladder_cont_rap_hmi.jpg" alt="programa_ladder_cont_rap_hmi" width="60%">
+<img src="imagenes\nivel_3_y_4\5-ejercicio_contadores_rapidos_con_hmi\programa_ladder_cont_rap_hmi.jpg" alt="programa_ladder_cont_rap_hmi" width="45%">
 
 <br>
 
