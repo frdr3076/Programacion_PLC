@@ -513,7 +513,30 @@ EM277-DP:
 Conexion S7-200 con EM277-DP:
 <br>
 <img src="imagenes\nivel_3_y_4\7-red-profibus\s7-200_y_em277_profibus_dp.jpeg" alt="s7-200_y_em277_profibus_dp" width="65%"><br>
-Para el dispositivo S7-200 hay que configurar el programa en TIA Portal para hacer MOV de VB100 a QB0 y también de IB0 a VB102 según diagrama.
+
+Configuración de Maestro (S7-300): <br>
+
+Se debe asignar una dirección a cada dispositivo esclavo: según diagrama se asignan las direcciones 4,5 y 6 a los esclavos y la dirección 2 al maestro:
+
+<br>
+<img src="imagenes\nivel_3_y_4\7-red-profibus\config_s7-300_dir_esclavos.jpeg" alt="config_s7-300_dir_esclavos" width="65%"><br>
+
+Luego se debe asignar VB100 a cada dispositivo esclavo: <br>
+
+<img src="imagenes\nivel_3_y_4\7-red-profibus\config_s7-300_vb100_de_esclavos.jpeg" alt="config_s7-300_vb100_de_esclavos" width="65%"> <br>
+
+Luego, según diagrama se debe asociar las direcciones de 2 bytes para entradas (I) y salida (Q) entre Maestro y Esclavo. Se asignarán desde 0 y 1 para el esclavo 4, luego 2 y 3 para esclavo 5 y para el esclavo 6 los bytes 4 y 5 según diagrama: <br>
+
+<img src="imagenes\nivel_3_y_4\7-red-profibus\config_s7-300_esclavos_DIR_IQ_01.jpeg" alt="config_s7-300_esclavos_DIR_IQ_01" width="65%"> <br>
+<br>
+
+<img src="imagenes\nivel_3_y_4\7-red-profibus\config_s7-300_esclavos_DIR_IQ_45.jpeg" alt="config_s7-300_esclavos_DIR_IQ_45" width="65%"> <br>
+
+<br>
+Configuración de Esclavos (S7-200): <br>
+
+Para el dispositivo S7-200 hay que configurar el programa en TIA Portal para hacer MOV de VB100 a QB0 y también de IB0 a VB102 según diagrama.<br>
+<img src="imagenes\nivel_3_y_4\7-red-profibus\programa_s7-200_profibus.jpeg" alt="programa_s7-200_profibus" width="65%"><br>
 
 <br>
 <img src="imagenes\nivel_3_y_4\7-red-profibus\programa_s7-200_profibus.jpeg" alt="programa_s7-200_profibus" width="65%"><br>
