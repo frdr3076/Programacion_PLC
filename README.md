@@ -33,6 +33,7 @@ Nivel 3
 Nivel 4
 
 - [Clase 17 - Redes en industria](clase-17---redes-industriales)
+- [Clase 18 - Red Profibus-DP](clase-18---red-profibus)
 
 ## Clase 1 - Introduccion
 <strong>Contactor:</strong><br>
@@ -496,3 +497,28 @@ Para NETW, también se leen 2 bytes de la CPU remota, direccion de CPU remota es
 
 5- Al pulsar el switch %I0.0 se debe accionar el %Q0.0 y encender LED.<br>
 <img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\conexion_red_industrial.jpg" alt="conexion_red_industrial" width="65%"><br>
+
+## Clase 18 - Red profibus
+
+<img src="imagenes\nivel_3_y_4\7-red-profibus\diagrama_red_profibus.jpeg" alt="diagrama_red_profibus" width="65%"><br>
+
+S7-200:
+<br>
+<img src="imagenes\nivel_3_y_4\7-red-profibus\s7-200.jpeg" alt="s7-200" width="65%"><br>
+
+EM277-DP:
+<br>
+<img src="imagenes\nivel_3_y_4\7-red-profibus\em277-profibus-dp.jpeg" alt="em277-profibus-dp" width="65%"><br>
+
+Conexion S7-200 con EM277-DP:
+<br>
+<img src="imagenes\nivel_3_y_4\7-red-profibus\s7-200_y_em277_profibus_dp.jpeg" alt="s7-200_y_em277_profibus_dp" width="65%"><br>
+Para el dispositivo S7-200 hay que configurar el programa en TIA Portal para hacer MOV de VB100 a QB0 y también de IB0 a VB102 según diagrama.
+
+<br>
+<img src="imagenes\nivel_3_y_4\7-red-profibus\programa_s7-200_profibus.jpeg" alt="programa_s7-200_profibus" width="65%"><br>
+<br>
+
+Prueba de funcionamiento del sistema con S7-300 y S7-200:<br>
+[Video funcionamiento Profibus-DP](imagenes\nivel_3_y_4\7-red-profibus\funcionamiento_profibus_s7-300_s7-200_em277.mp4)
+<br>
