@@ -498,7 +498,7 @@ Para NETW, también se leen 2 bytes de la CPU remota, direccion de CPU remota es
 5- Al pulsar el switch %I0.0 se debe accionar el %Q0.0 y encender LED.<br>
 <img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\conexion_red_industrial.jpg" alt="conexion_red_industrial" width="65%"><br>
 
-## Clase 18 - Red profibus
+## Clase 18 - red profibus
 
 <img src="imagenes\nivel_3_y_4\7-red-profibus\diagrama_red_profibus.jpeg" alt="diagrama_red_profibus" width="65%"><br>
 
