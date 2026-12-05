@@ -504,15 +504,15 @@ Para NETW, también se leen 2 bytes de la CPU remota, direccion de CPU remota es
 
 S7-200:
 <br>
-<img src="imagenes\nivel_3_y_4\7-red-profibus\s7-200.jpeg" alt="s7-200" width="65%"><br>
+<img src="imagenes\nivel_3_y_4\7-red-profibus\s7-200.jpeg" alt="s7-200" width="55%"><br>
 
 EM277-DP:
 <br>
-<img src="imagenes\nivel_3_y_4\7-red-profibus\em277-profibus-dp.jpeg" alt="em277-profibus-dp" width="65%"><br>
+<img src="imagenes\nivel_3_y_4\7-red-profibus\em277-profibus-dp.jpeg" alt="em277-profibus-dp" width="55%"><br>
 
 Conexion S7-200 con EM277-DP:
 <br>
-<img src="imagenes\nivel_3_y_4\7-red-profibus\s7-200_y_em277_profibus_dp.jpeg" alt="s7-200_y_em277_profibus_dp" width="65%"><br>
+<img src="imagenes\nivel_3_y_4\7-red-profibus\s7-200_y_em277_profibus_dp.jpeg" alt="s7-200_y_em277_profibus_dp" width="55%"><br>
 
 Configuración de Maestro (S7-300): <br>
 
