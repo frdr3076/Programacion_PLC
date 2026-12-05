@@ -451,6 +451,10 @@ Esquema de una red industrial: <br>
 <br>
 
 Programa:
+[comunicacion plc punto a punto: comunicacion_plc_6_3_18112026.mwp](Programas)
+[comunicacion plc punto a punto: comunicacion_plc_6_18112026.mwp](Programas)
+
+<br>
 <br>
 Se realiza ejercicio que consiste en comunicar dos PLCs S7-200 entre sí, y al activar %I0.0 en uno active la salida %Q0.0 del otro.
 Esta es una comunicación punto a punto que utiliza el puerto 0 y comparten variables de memoria entre los PLCs.<br>
@@ -497,6 +501,8 @@ Para NETW, también se leen 2 bytes de la CPU remota, direccion de CPU remota es
 
 5- Al pulsar el switch %I0.0 se debe accionar el %Q0.0 y encender LED.<br>
 <img src="imagenes\nivel_3_y_4\6-comunicacion_industrial\conexion_red_industrial.jpg" alt="conexion_red_industrial" width="65%"><br>
+
+
 
 ## Clase 18 - red profibus
 
@@ -545,3 +551,7 @@ Para el dispositivo S7-200 hay que configurar el programa en TIA Portal para hac
 Prueba de funcionamiento del sistema con S7-300 y S7-200:<br>
 [Video funcionamiento Profibus-DP](imagenes\nivel_3_y_4\7-red-profibus\funcionamiento_profibus_s7-300_s7-200_em277.mp4)
 <br>
+
+Programas:
+[s7-300-maestro](Programas\S7-300_clase_02122026)
+[s7-200-esclavo: red prof 021226.mwp](Programas)
