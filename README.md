@@ -34,6 +34,7 @@ Nivel 4
 
 - [Clase 17 - Redes en industria](clase-17---redes-industriales)
 - [Clase 18 - Red Profibus-DP](clase-18---red-profibus)
+- [Clase 19 - Red Profibus con ASI](clase-19---red-profibus+ASI)
 
 ## Clase 1 - Introduccion
 <strong>Contactor:</strong><br>
@@ -555,3 +556,14 @@ Prueba de funcionamiento del sistema con S7-300 y S7-200:<br>
 Programas:
 [s7-300-maestro](Programas\S7-300_clase_02122026)
 [s7-200-esclavo: red prof 021226.mwp](Programas)
+
+
+## Clase 19 - red profibus+ASI
+
+ASI te permite trabajar directamente con los dispositivos de campo en lugar del PLC.
+Los dispositivos con ASI se caracterizan por utilizar un cable amarillo con polaridad definida para ser conectado. Energía y datos van por el los mismos cables.
+Sobre los dispositivos analógicos y digitales se puede utilizar un "ASI Interface Unit" equipo que puede describir por pantalla la dirección y perfil del dispositivo de campo. El perfil es una secuencia de 4 números que describen al dispositivo.
+
+Utilizaremos un S7-300 como maestro, 2 S7-200 junto con EM277 como esclavos y luego el Link ASI para conectarnos a dispositivos con perfiles específicos que manejan el protocolo ASI.
+
+Esquema:
