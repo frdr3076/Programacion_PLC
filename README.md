@@ -507,8 +507,11 @@ Para NETW, también se leen 2 bytes de la CPU remota, direccion de CPU remota es
 
 ## Clase 18 - red profibus
 
+### Esquematico:
+<br>
 <img src="imagenes\nivel_3_y_4\7-red-profibus\diagrama_red_profibus.jpeg" alt="diagrama_red_profibus" width="65%"><br>
 
+### Armado de red: 
 S7-200:
 <br>
 <img src="imagenes\nivel_3_y_4\7-red-profibus\s7-200.jpeg" alt="s7-200" width="55%"><br>
@@ -549,11 +552,11 @@ Para el dispositivo S7-200 hay que configurar el programa en TIA Portal para hac
 <img src="imagenes\nivel_3_y_4\7-red-profibus\programa_s7-200_profibus.jpeg" alt="programa_s7-200_profibus" width="65%"><br>
 <br>
 
-Prueba de funcionamiento del sistema con S7-300 y S7-200:<br>
+### Prueba de funcionamiento del sistema con S7-300 y S7-200:<br>
 [Video funcionamiento Profibus-DP](imagenes\nivel_3_y_4\7-red-profibus\funcionamiento_profibus_s7-300_s7-200_em277.mp4)
 <br>
 
-Programas:
+### Programas:
 [s7-300-maestro](Programas\S7-300_clase_02122026)
 [s7-200-esclavo: red prof 021226.mwp](Programas)
 
@@ -566,4 +569,58 @@ Sobre los dispositivos analógicos y digitales se puede utilizar un "ASI Interfa
 
 Utilizaremos un S7-300 como maestro, 2 S7-200 junto con EM277 como esclavos y luego el Link ASI para conectarnos a dispositivos con perfiles específicos que manejan el protocolo ASI.
 
+<br>
 Esquema:
+<br>
+<img src="imagenes\nivel_3_y_4\8-red-profibus+asi\esquema_profibus_asi.jpeg" alt="esquema_profibus_asi" width="65%"><br>
+<br>
+
+### Armado de red:
+
+S7-300
+<br>
+<img src="imagenes\nivel_3_y_4\8-red-profibus+asi\s7-300.jpeg" alt="s7-300" width="65%"><br>
+<br>
+
+Nodo 1: S7-300 junto con S7200 y EM277:
+<br>
+<img src="imagenes\nivel_3_y_4\8-red-profibus+asi\s7-300_con_s7-200_em377.jpeg" alt="s7-300_con_s7-200_em377" width="65%"><br>
+<br>
+
+Nodo 2: S7200 y EM277:
+<br>
+<img src="imagenes\nivel_3_y_4\8-red-profibus+asi\s7-200_em377.jpeg" alt="s7-200_em377" width="65%"><br>
+<br>
+
+Nodo 3: ASI Linker y dispositivo ASI digital:
+<br>
+<img src="imagenes\nivel_3_y_4\8-red-profibus+asi\asi_linker.jpeg" alt="asi_linker" width="65%"><br>
+<br>
+<img src="imagenes\nivel_3_y_4\8-red-profibus+asi\dispo_asi_digital.jpeg" alt="dispo_asi_digital" width="65%"><br>
+<br>
+<img src="imagenes\nivel_3_y_4\8-red-profibus+asi\red_link_dispositivo_asi_digital.jpeg" alt="red_asi_digital" width="65%"><br>
+<br>
+
+Nodo 4: ASI Linker y dispositivo ASI analógico:
+<br>
+<img src="imagenes\nivel_3_y_4\8-red-profibus+asi\dispo_asi_analogico.jpeg" alt="dispo_asi_analogico" width="65%"><br>
+<br>
+<img src="imagenes\nivel_3_y_4\8-red-profibus+asi\red_link_dispositivo_asi_analogico.jpeg" alt="red_link_dispositivo_asi_analogico" width="65%"><br>
+<br>
+
+### Programas profibus + ASI:
+
+Programa S7-300: <br>
+<br>
+<img src="imagenes\nivel_3_y_4\8-red-profibus+asi\programa_s7-300.jpeg" alt="programa_s7-300" width="65%"><br>
+<br>
+<img src="imagenes\nivel_3_y_4\8-red-profibus+asi\programa_esclavo_4_s7-200.jpeg" alt="programa_esclavo_4_s7-200" width="65%"><br>
+<br>
+<img src="imagenes\nivel_3_y_4\8-red-profibus+asi\programa_esclavo_5_s7-200.jpeg" alt="programa_esclavo_5_s7-200" width="65%"><br>
+<br>
+
+### Prueba de funcionamiento de red:
+[Funcionamiento ASI Digital](imagenes\nivel_3_y_4\8-red-profibus+asi\prueba_asi_digital.mp4)
+<br>
+[Funcionamiento ASI Analogico](imagenes\nivel_3_y_4\8-red-profibus+asi\prueba_asi_analogico.mp4)
+
